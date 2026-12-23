@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# Data & models (large / downloaded)
+data/connectome/*
+!data/connectome/README.md
+data/english/*.txt
+!data/english/.gitkeep
+checkpoints/
+*.pt
+*.pth
+
+# Logs
+runs/
+logs/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
